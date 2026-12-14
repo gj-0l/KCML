@@ -1,4 +1,4 @@
-const B={b1:'assets/bag1.png',b2:'assets/bag2.png',b3:'assets/bag3.png'};document.querySelectorAll('[data-b]').forEach(i=>i.src=B[i.dataset.b]);
+const B={b1:'bag1.png',b2:'bag2.png',b3:'bag3.png'};document.querySelectorAll('[data-b]').forEach(i=>i.src=B[i.dataset.b]);
 document.getElementById('yr').textContent=new Date().getFullYear();
 const rt=document.documentElement;let th=null;try{th=localStorage.getItem('kc-theme')}catch(e){}
 rt.dataset.theme=th||'dark';

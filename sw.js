@@ -1,5 +1,5 @@
-const V='kcml-v2';
-const FILES=['./','index.html','style.css','script.js','manifest.webmanifest','assets/logo.png','assets/bag1.png','assets/bag2.png','assets/bag3.png','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png'];
+const V='kcml-v3';
+const FILES=['./','index.html','style.css','script.js','manifest.webmanifest','logo.png','bag1.png','bag2.png','bag3.png','icon-192.png','icon-512.png','apple-touch-icon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n!==V).map(n=>caches.delete(n)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{
